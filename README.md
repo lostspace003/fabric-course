@@ -1,48 +1,41 @@
-# Microsoft Fabric Project Course: Brightcart Delivery Promise
+# Build Real-Time AI on Microsoft Fabric: labs
 
-A 147-minute project course for complete beginners. A learner who has never opened Fabric creates an account, tours the
-platform, watches each component solve one small problem for Brightcart (a fictional online retailer), then builds one
-connected solution: a medallion lakehouse, an MLflow experiment and registered model, a real-time endpoint feeding a
-checkout app, a stream into an Eventhouse with a live dashboard and an alert, nightly batch scoring into Power BI, and a
-model v2 swap with no app change.
+Lab guides, data, notebooks and the checkout app of the course. You build one connected system for Brightcart, a fictional online shop: the checkout knows, before the customer pays, whether an order is likely to arrive late.
 
-Trainer: Jalal. Published on the Gennoor Learning Studio. The kit that specifies the course is in `kit/` (unchanged).
+## Lab guides
 
-## Layout
+Step-by-step guides for the labs, in the folder [`labs`](labs). The data, notebooks, queries and app they use are in the other folders of this repository.
+
+| Lab | You build | Guide |
+|---|---|---|
+| 1 | A lakehouse, shortcuts to the reference tables, and a pipeline that lands five history files | [PDF](labs/Lab%201%20-%20Land%20the%20data%20-%20Lab%20guide.pdf) |
+| 2 | Clean silver tables, then gold tables with sixteen features and no data leakage | [PDF](labs/Lab%202%20-%20Bronze%20to%20silver%20to%20gold%20features%20-%20Lab%20guide.pdf) |
+| 3 | Two models in one experiment, with the better one registered as version 1 | [PDF](labs/Lab%203%20-%20Train%2C%20track%2C%20register%20-%20Lab%20guide.pdf) |
+| 4 | A live endpoint, and a checkout app that asks it for the risk of each order | [PDF](labs/Lab%204%20-%20Real-time%20endpoint%20and%20checkout%20app%20-%20Lab%20guide.pdf) |
+| 5 | A stream of checkouts, a live dashboard, and an alert for risky orders | [PDF](labs/Lab%205%20-%20Stream%2C%20live%20dashboard%2C%20alert%20-%20Lab%20guide.pdf) |
+| 6 | A nightly scoring pipeline and a Power BI report | [PDF](labs/Lab%206%20-%20Batch%20scoring%2C%20orchestration%2C%20Power%20BI%20-%20Lab%20guide.pdf) |
+| 7 | Version 2 of the model with no change to the app, then a clean shutdown | [PDF](labs/Lab%207%20-%20Operate%20versions%2C%20lineage%2C%20cost%20-%20Lab%20guide.pdf) |
+| Optional 3.8 | Copilot and a Fabric data agent. Needs a paid F2 capacity or higher | [PDF](labs/Optional%203.8%20-%20AI%20layer%20on%20paid%20capacity%20-%20Lab%20guide.pdf) |
+| Optional 3.9 | The same model served from Azure Machine Learning. Needs an Azure subscription | [PDF](labs/Optional%203.9%20-%20Azure%20ML%20managed%20online%20endpoint%20-%20Lab%20guide.pdf) |
+
+Course page: [gennoor.com/studio/build-real-time-ai-on-microsoft-fabric](https://www.gennoor.com/studio/build-real-time-ai-on-microsoft-fabric)
+
+## What is in the folders
+
 | Folder | What |
 |---|---|
-| `course/RUN_OF_SHOW.md` | every lesson, its duration and the running total (cap 150 min) |
-| `course/part-1-tour`, `part-2-components` | demo scripts 1.1–2.11 (narration + on-screen action) |
-| `course/part-3-project` | 3.0 brief, Labs 1–7: `lab-guide.md` (for learners) + `script.md` (recording) |
-| `course/optional` | 3.8 AI layer (paid capacity), 3.9 Azure ML alternative |
-| `course/ML_CARDS.md` | "In one minute" cards for ML ideas the course uses but does not teach |
-| `slides/` | S1–S5, chapter cards, lower-thirds, end card; `animations/A01…A12.html` + `render.py` → `out/*.mp4` |
-| `assets/icons/` | official Microsoft Fabric icons, byte-identical to `kit/icons` (never edit) |
-| `data/` | seeded synthetic data (`generator/generate.py`, seed 42), `manifest.json`, `DATA_DICTIONARY.md` |
-| `fabric/` | notebooks nb_00…nb_04, SQL, KQL, DAX + report spec, pipeline and Activator build specs |
-| `app/checkout-simulator` | Streamlit consumer of the model endpoint (mock mode needs no Fabric) |
-| `ops/` | cost guardrails and cleanup |
-| `OPEN_QUESTIONS.md`, `QA_REPORT.md` | what must be verified at the dry run; definition-of-done results |
+| `labs/` | the step-by-step guides |
+| `data/` | made-up shop data (customers, orders, shipments, weather), and the script that creates it |
+| `fabric/` | notebooks, SQL, KQL, report and pipeline notes for each lab |
+| `app/checkout-simulator` | the checkout app. It runs without Fabric in practice mode |
+| `contracts/` | the shape of the data the app and the model exchange |
+| `ops/` | cost rules and the clean-up list |
 
-## Run the labs
-1. Get a Fabric trial (lesson 1.2). Parts 1–3 run on the trial; only 3.8 / 3.9 need paid capacity or an Azure subscription.
-2. Do Part 2 in `ws-fabric-tour` (it creates `lh_reference` and `sqldb_brightcart_ops`), or run the fallback in Lab 1 step 0.
-3. Follow `course/part-3-project/lab-01…lab-07` in order. Each lab ends with a ✅ checkpoint and an "If this fails" box.
-4. The app: `cd app/checkout-simulator`, `pip install -r requirements.txt`, `streamlit run app.py` (mock mode by default; live
-   mode needs the `.env` from Lab 4). Never commit `.env`.
+## Start
 
-## Regenerate the data and run the checks
-```
-python -m venv .venv && .venv/Scripts/pip install -r requirements-dev.txt
-.venv/Scripts/python data/generator/generate.py --check
-.venv/Scripts/python -m pytest data/generator/tests app/checkout-simulator/tests -q
-.venv/Scripts/python slides/lint_icons.py
-```
-The generator targets (kit 02 §4.4) are asserted by the tests: late rate 18–22 %, carrier-3 remote ≥ 35 %, peak ≥ 1.5× off-peak,
-LightGBM holdout ROC-AUC 0.80–0.87 and ≥ 0.03 above the logistic baseline.
+1. Get a Microsoft Fabric trial. Labs 1 to 7 run on it. Only the optional labs 3.8 and 3.9 need a paid capacity or an Azure subscription.
+2. Follow the labs in order. Every lab ends with a checkpoint and a short "If this fails" box.
+3. The app: `cd app/checkout-simulator`, `pip install -r requirements.txt`, `streamlit run app.py`. Live mode needs the `.env` file you make in Lab 4. Keep that file on your computer.
+4. Turn off endpoints and schedules after each session. `ops/cleanup.md` has the list.
 
-## Rules kept everywhere
-- Trial first; paid-only features are optional and labelled. Costs are said out loud; endpoints and schedules are turned off after use.
-- Synthetic data only. No secrets in the repo (`.env.example` shows the keys).
-- Icons: official files only, unchanged, labelled; motion = opacity, position, uniform scale.
-- Every UI-dependent step carries `⟲ verify at recording`; unknowns go to `OPEN_QUESTIONS.md`, never guessed.
+All data is made up.
