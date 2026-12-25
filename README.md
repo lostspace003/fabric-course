@@ -2,6 +2,8 @@
 
 Lab guides, data, notebooks and the checkout app of the course. You build one connected system for Brightcart, a fictional online shop: the checkout knows, before the customer pays, whether an order is likely to arrive late.
 
+- **Videos:** [playlist on YouTube](https://www.youtube.com/playlist?list=PLUpYGLD3hQ_E)
+
 ## Lab guides
 
 Step-by-step guides for the labs, in the folder [`labs`](labs). The data, notebooks, queries and app they use are in the other folders of this repository.
@@ -19,6 +21,22 @@ Step-by-step guides for the labs, in the folder [`labs`](labs). The data, notebo
 | Optional 3.9 | The same model served from Azure Machine Learning. Needs an Azure subscription | [PDF](labs/Optional%203.9%20-%20Azure%20ML%20managed%20online%20endpoint%20-%20Lab%20guide.pdf) |
 
 Course page: [gennoor.com/studio/build-real-time-ai-on-microsoft-fabric](https://www.gennoor.com/studio/build-real-time-ai-on-microsoft-fabric)
+
+## Which video goes with which lab
+
+The module video shows every lesson of the lab in order. The topic videos are shorter and cover one subject each. [Full course in one video](https://youtu.be/Hfl4eQZGPak).
+
+| Lab | Module video | Topic videos |
+|---|---|---|
+| 1 | [Module 3](https://youtu.be/SlHhDP1nKW4) | [Fabric Data Factory: Dataflow Gen2, Pipeline and Copy Job](https://youtu.be/OOLZ8ORziJ0) |
+| 2 | [Module 3](https://youtu.be/SlHhDP1nKW4) | [Microsoft Fabric Notebooks: Bronze, Silver, Gold with Spark](https://youtu.be/_PwMBq2U4U8) |
+| 3 | [Module 3](https://youtu.be/SlHhDP1nKW4) | [Train an ML Model in Microsoft Fabric: MLflow and LightGBM](https://youtu.be/Mgly8147aTg) |
+| 4 | [Module 3](https://youtu.be/SlHhDP1nKW4) | [Deploy an ML Model: Fabric Endpoint vs Azure ML Endpoint](https://youtu.be/SQy3FohcTuQ) |
+| 5 | [Module 3](https://youtu.be/SlHhDP1nKW4) | [Fabric Real-Time Intelligence: Live Dashboard and Alerts](https://youtu.be/EHYeScXjTtY) |
+| 6 | [Module 3](https://youtu.be/SlHhDP1nKW4) | [Power BI on Microsoft Fabric: Build a Direct Lake Report](https://youtu.be/zJbCvM9z71k) |
+| 7 | [Module 3](https://youtu.be/SlHhDP1nKW4) | [Deploy an ML Model: Fabric Endpoint vs Azure ML Endpoint](https://youtu.be/SQy3FohcTuQ) |
+| Optional 3.8 | [Module 3](https://youtu.be/SlHhDP1nKW4) | [Microsoft Fabric Copilot and Data Agents: Ask Your Data](https://youtu.be/Xeulbc7Pksc) |
+| Optional 3.9 | [Module 3](https://youtu.be/SlHhDP1nKW4) | [Deploy an ML Model: Fabric Endpoint vs Azure ML Endpoint](https://youtu.be/SQy3FohcTuQ) |
 
 ## What is in the folders
 
