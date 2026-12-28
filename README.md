@@ -24,19 +24,19 @@ Course page: [gennoor.com/studio/build-real-time-ai-on-microsoft-fabric](https:/
 
 ## Which video goes with which lab
 
-The module video shows every lesson of the lab in order. The topic videos are shorter and cover one subject each. [Full course in one video](https://youtu.be/Hfl4eQZGPak).
+The module video shows every lesson of the lab in order. [Full course in one video](https://youtu.be/Hfl4eQZGPak).
 
-| Lab | Module video | Topic videos |
-|---|---|---|
-| 1 | [Module 3](https://youtu.be/SlHhDP1nKW4) | - |
-| 2 | [Module 3](https://youtu.be/SlHhDP1nKW4) | [Microsoft Fabric Notebooks: Bronze, Silver, Gold with Spark](https://youtu.be/_PwMBq2U4U8) |
-| 3 | [Module 3](https://youtu.be/SlHhDP1nKW4) | - |
-| 4 | [Module 3](https://youtu.be/SlHhDP1nKW4) | - |
-| 5 | [Module 3](https://youtu.be/SlHhDP1nKW4) | - |
-| 6 | [Module 3](https://youtu.be/SlHhDP1nKW4) | - |
-| 7 | [Module 3](https://youtu.be/SlHhDP1nKW4) | - |
-| Optional 3.8 | [Module 3](https://youtu.be/SlHhDP1nKW4) | - |
-| Optional 3.9 | [Module 3](https://youtu.be/SlHhDP1nKW4) | - |
+| Lab | Module video |
+|---|---|
+| 1 | [Module 3](https://youtu.be/SlHhDP1nKW4) |
+| 2 | [Module 3](https://youtu.be/SlHhDP1nKW4) |
+| 3 | [Module 3](https://youtu.be/SlHhDP1nKW4) |
+| 4 | [Module 3](https://youtu.be/SlHhDP1nKW4) |
+| 5 | [Module 3](https://youtu.be/SlHhDP1nKW4) |
+| 6 | [Module 3](https://youtu.be/SlHhDP1nKW4) |
+| 7 | [Module 3](https://youtu.be/SlHhDP1nKW4) |
+| Optional 3.8 | [Module 3](https://youtu.be/SlHhDP1nKW4) |
+| Optional 3.9 | [Module 3](https://youtu.be/SlHhDP1nKW4) |
 
 ## What is in the folders
 
